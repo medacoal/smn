@@ -1,5 +1,5 @@
 import React from "react";
-import smnlogo from "../images/logo.png"; // adjust path if needed
+import smnlogo from "/logo.png"; // adjust path if needed
 
 export default function About() {
   return (
